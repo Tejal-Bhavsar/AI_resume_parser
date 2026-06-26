@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+chromadb
+pypdf
+python-docx
+python-dotenv
+httpx
